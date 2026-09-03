@@ -1,0 +1,69 @@
+# Node
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+backend/.venv/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Runtime / uploaded files
+backend/storage/
+storage/
+large_files/
+backups/
+media/
+downloads/
+tmp/
+cache/
+logs/
+
+# SQLite / database files
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+
+# Large local files
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+*.bz2
+*.xz
+*.iso
+*.dmg
+*.img
+*.mkv
+*.mp4
+*.mov
+*.avi
+*.wmv
+*.mpeg
+*.mpg
+*.m4v
+*.bak
+*.tmp
+*.log
+*.dump
+*.bin
+*.dat
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# npm logs
+npm-debug.log*

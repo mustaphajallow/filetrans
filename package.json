@@ -1,0 +1,13 @@
+{
+  "name": "filetrans",
+  "private": true,
+  "scripts": {
+    "dev:backend": ".\\.venv\\Scripts\\python.exe backend\\main.py",
+    "dev:frontend": "npm --prefix frontend run dev -- --host 0.0.0.0",
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "start": "npm run dev"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.1"
+  }
+}
